@@ -1,5 +1,10 @@
 # Changelog
 
+## [2.2.0] - 2026-12-27
+
+### Added
+- Holding to Personal Account public shell for vacant webapp slot 10 of 71: empty gauge/bar dashboard, neutral record buttons, modal, local JSON import/export/clear. No private register in repo; browser-local only. Chessboard/Sudoku source preserved for Arcade.
+
 ## [2.1.0] - 2026-10-26
 
 ### Added
